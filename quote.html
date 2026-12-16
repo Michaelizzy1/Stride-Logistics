@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Get a Quote | Stride Logistics &amp; Rentals Nigeria Limited</title>
+<meta name="description" content="Request a quote for car hire, 18-seater bus hire, freight and haulage or travel services in Abuja. We reply with price and availability.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0A2150;--navy-2:#102E6B;--teal:#1FA79B;--teal-d:#0E7C74;--mist:#EEF5F8;--ink:#0B1A38;--muted:#52627F;--amber:#FFB52E;--display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--body:"Instrument Sans","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--body);color:var(--ink);background:var(--mist);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+a{color:inherit}svg{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--display);line-height:1.08;letter-spacing:-.02em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 16px var(--body);padding:14px 26px;border-radius:999px;border:2px solid transparent;text-decoration:none;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-amber{background:var(--amber);color:var(--navy)}.btn-amber:hover{background:#ffc552}
+
+header{position:sticky;top:0;z-index:50;background:rgba(10,33,80,.97);backdrop-filter:blur(8px)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font:800 22px var(--display);color:#fff;text-decoration:none;display:flex;align-items:center;gap:10px;letter-spacing:-.02em}
+.logo i{display:block;width:30px;height:30px;background:var(--teal);clip-path:polygon(0 0,60% 0,100% 50%,60% 100%,0 100%,40% 50%)}
+.logo small{display:block;font:500 11px var(--body);color:#9fb4d8;margin-top:-3px}
+nav ul{display:flex;gap:30px;list-style:none;align-items:center}
+nav a{color:#dbe6fb;text-decoration:none;font-weight:500;font-size:15px}
+nav a:hover{color:#fff}
+nav .btn{padding:10px 20px;color:var(--navy)}
+.menu{display:none;margin-left:auto;background:none;border:0;color:#fff;width:44px;height:44px;cursor:pointer}
+.menu span,.menu span:before,.menu span:after{display:block;width:24px;height:2px;background:#fff;position:relative;margin:auto}
+.menu span:before,.menu span:after{content:"";position:absolute;left:0}
+.menu span:before{top:-7px}.menu span:after{top:7px}
+
+.phero{background:linear-gradient(100deg,var(--navy),var(--navy-2));color:#fff;padding:56px 0 64px;position:relative;overflow:hidden}
+.phero:after{content:"";position:absolute;right:-8%;top:-40%;width:40%;height:180%;background:var(--teal);opacity:.16;transform:skewX(-18deg)}
+.phero .wrap{position:relative;z-index:2}
+.crumbs{font-size:14px;color:#9fb4d8;margin-bottom:16px}
+.crumbs a{text-decoration:none}.crumbs a:hover{color:#fff}
+.phero h1{font-size:clamp(36px,5vw,58px);font-weight:800}
+.phero p{color:#c9d8f3;font-size:18px;max-width:34em;margin-top:14px}
+
+.layout{display:grid;grid-template-columns:1.5fr .8fr;gap:24px;padding:48px 0 88px;align-items:start}
+.card{background:#fff;border:1px solid #d9e4ec;border-radius:24px;padding:36px}
+.step{display:flex;align-items:center;gap:12px;margin:0 0 16px}
+.step b{display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--navy);color:#fff;font:700 15px var(--display)}
+.step h2{font-size:22px;color:var(--navy)}
+.step+*{margin-bottom:30px}
+
+/* service tiles */
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;border:0}
+.tile{position:relative;display:block}
+.tile input{position:absolute;opacity:0;inset:0;cursor:pointer}
+.tile span{display:flex;flex-direction:column;gap:10px;align-items:flex-start;padding:18px 16px;border:2px solid #d3dfe9;border-radius:16px;height:100%;font-weight:600;color:var(--navy);line-height:1.25;transition:border-color .15s,background .15s}
+.tile svg{width:34px;height:34px;stroke:var(--teal-d);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.tile small{font-weight:400;font-size:13px;color:var(--muted)}
+.tile input:checked+span{border-color:var(--navy);background:var(--navy);color:#fff}
+.tile input:checked+span svg{stroke:var(--amber)}
+.tile input:checked+span small{color:#b9c9e6}
+.tile input:focus-visible+span{outline:3px solid var(--amber);outline-offset:3px}
+
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.full{grid-column:1/-1}
+label{font-size:13px;font-weight:600;color:var(--navy);display:block;margin-bottom:4px}
+input[type=text],input[type=tel],input[type=date],input[type=number],select,textarea{width:100%;font:500 16px var(--body);padding:12px;border:1.5px solid #cfdbe6;border-radius:10px;background:#fff;color:var(--ink)}
+textarea{resize:vertical;min-height:100px}
+input:focus,select:focus,textarea:focus{border-color:var(--teal);outline:none;box-shadow:0 0 0 3px rgba(31,167,155,.25)}
+.panel[hidden]{display:none}
+.acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:8px}
+.acts .btn{flex:1;min-width:190px}
+.send-wa{background:var(--teal);color:#fff}.send-wa:hover{background:var(--teal-d)}
+.send-mail{background:transparent;color:var(--navy);border-color:#b8c9d8}.send-mail:hover{background:var(--mist)}
+.note{font-size:12.5px;color:var(--muted);text-align:center;margin-top:12px}
+
+/* side */
+.side{position:sticky;top:90px;display:grid;gap:16px}
+.next{background:var(--navy);color:#fff;border-radius:24px;padding:32px}
+.next h3{font-size:22px;margin-bottom:18px}
+.next ol{list-style:none;counter-reset:n;display:grid;gap:16px}
+.next li{counter-increment:n;display:flex;gap:14px;align-items:flex-start;color:#c3d1ea;font-size:15.5px}
+.next li:before{content:counter(n);flex:none;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--teal);color:#fff;font-weight:700;font-size:14px}
+.next li b{color:#fff;display:block;font-weight:600}
+.help{background:#fff;border:1px solid #d9e4ec;border-radius:24px;padding:26px}
+.help h3{font-size:19px;color:var(--navy);margin-bottom:6px}
+.help p{font-size:15px;color:var(--muted);margin-bottom:12px}
+.help a{display:block;font-weight:600;font-size:18px;color:var(--teal-d);text-decoration:none}
+.help a:hover{text-decoration:underline}
+
+footer{background:#061433;color:#9fb4d8;font-size:14px;border-top:4px solid var(--teal);padding:28px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+footer a{text-decoration:none}footer a:hover{color:#fff}
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.3)}
+
+@media(max-width:980px){.layout{grid-template-columns:1fr}.side{position:static}.tiles{grid-template-columns:1fr 1fr}}
+@media(max-width:760px){
+  .menu{display:block}
+  nav ul{position:absolute;top:68px;left:0;right:0;background:var(--navy);flex-direction:column;padding:12px 24px 24px;gap:18px;align-items:flex-start;display:none}
+  nav ul.open{display:flex}
+  .card{padding:26px 20px}.fields{grid-template-columns:1fr}.layout{padding:32px 0 64px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="stride-homepage.html" aria-label="Stride home"><i></i><span>STRIDE<small>Logistics &amp; Rentals</small></span></a>
+    <button class="menu" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <nav aria-label="Main">
+      <ul id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="fleet.html">Fleet</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a class="btn btn-amber" href="quote.html" aria-current="page">Get a quote</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="phero">
+  <div class="wrap">
+    <div class="crumbs"><a href="stride-homepage.html">Home</a> / Get a quote</div>
+    <h1>Get a quote</h1>
+    <p>Tell us what you need. We reply with price and availability, usually on WhatsApp.</p>
+  </div>
+</section>
+
+<div class="wrap layout">
+  <form class="card" id="qf" novalidate>
+    <div class="step"><b>1</b><h2>What do you need?</h2></div>
+    <fieldset class="tiles" aria-label="Service">
+      <label class="tile"><input type="radio" name="svc" value="car" checked><span><svg viewBox="0 0 48 48"><path d="M6 30l4-12a4 4 0 0 1 4-3h20a4 4 0 0 1 4 3l4 12v8H6z"/><circle cx="14" cy="32" r="2"/><circle cx="34" cy="32" r="2"/></svg>Car rental<small>Economy to executive</small></span></label>
+      <label class="tile"><input type="radio" name="svc" value="bus"><span><svg viewBox="0 0 48 48"><rect x="8" y="6" width="32" height="32" rx="5"/><path d="M8 22h32M16 38v4M32 38v4"/></svg>Bus hire<small>18-seater</small></span></label>
+      <label class="tile"><input type="radio" name="svc" value="freight"><span><svg viewBox="0 0 48 48"><path d="M3 12h26v22H3zM29 19h9l7 8v7H29z"/><circle cx="12" cy="36" r="4"/><circle cx="37" cy="36" r="4"/></svg>Freight &amp; haulage<small>Goods across Nigeria</small></span></label>
+      <label class="tile"><input type="radio" name="svc" value="other"><span><svg viewBox="0 0 48 48"><path d="M44 8L4 22l14 5 5 14 6-9 10 5z"/></svg>Something else<small>Flights, hotels, fleet, security</small></span></label>
+    </fieldset>
+
+    <div class="step"><b>2</b><h2>Trip details</h2></div>
+    <div>
+      <div class="fields panel" data-p="car">
+        <div><label for="c1">Car type</label><select id="c1" data-l="Car type"><option>Economy</option><option>SUV</option><option>Sedan</option><option>Executive</option><option>Not sure, advise me</option></select></div>
+        <div><label for="c2">Driver</label><select id="c2" data-l="Driver"><option>Self-drive</option><option>With driver</option></select></div>
+        <div><label for="c3">Pickup date</label><input id="c3" type="date" data-l="Pickup date" required></div>
+        <div><label for="c4">Days needed</label><input id="c4" type="number" min="1" value="1" data-l="Days" required></div>
+        <div class="full"><label for="c5">Pickup location</label><input id="c5" type="text" placeholder="e.g. Wuse 2, Abuja" data-l="Pickup location" required></div>
+      </div>
+      <div class="fields panel" data-p="bus" hidden>
+        <div><label for="b1">Date</label><input id="b1" type="date" data-l="Date" required></div>
+        <div><label for="b2">Passengers (max 18)</label><input id="b2" type="number" min="1" max="18" value="10" data-l="Passengers" required></div>
+        <div><label for="b3">Pickup point</label><input id="b3" type="text" data-l="Pickup point" required></div>
+        <div><label for="b4">Destination</label><input id="b4" type="text" data-l="Destination" required></div>
+        <div class="full"><label for="b5">Return trip?</label><select id="b5" data-l="Return trip"><option>No, one way</option><option>Yes, return</option></select></div>
+      </div>
+      <div class="fields panel" data-p="freight" hidden>
+        <div><label for="f1">From</label><input id="f1" type="text" placeholder="City" data-l="From" required></div>
+        <div><label for="f2">To</label><input id="f2" type="text" placeholder="City" data-l="To" required></div>
+        <div><label for="f3">Cargo type</label><select id="f3" data-l="Cargo type"><option>General goods</option><option>Equipment</option><option>Building materials</option><option>Other</option></select></div>
+        <div><label for="f4">Approx. weight</label><input id="f4" type="text" placeholder="e.g. 3 tonnes" data-l="Weight" required></div>
+        <div class="full"><label for="f5">Preferred pickup date</label><input id="f5" type="date" data-l="Preferred date"></div>
+      </div>
+      <div class="fields panel" data-p="other" hidden>
+        <div class="full"><label for="o1">Service</label><select id="o1" data-l="Service"><option>Flight booking</option><option>Hotel reservation</option><option>Fleet management</option><option>Mobile security</option><option>Something else</option></select></div>
+        <div class="full"><label for="o2">Details</label><textarea id="o2" placeholder="Dates, destination or what you need" data-l="Details" required></textarea></div>
+      </div>
+    </div>
+
+    <div class="step"><b>3</b><h2>Your details</h2></div>
+    <div class="fields">
+      <div><label for="n1">Your name</label><input id="n1" type="text" autocomplete="name" required></div>
+      <div><label for="n2">Phone number</label><input id="n2" type="tel" autocomplete="tel" required></div>
+      <div class="full"><label for="n3">Anything else we should know? (optional)</label><textarea id="n3"></textarea></div>
+    </div>
+    <div class="acts" style="margin-top:22px">
+      <button class="btn send-wa" type="submit" data-via="wa">Send on WhatsApp</button>
+      <button class="btn send-mail" type="submit" data-via="mail">Send by email</button>
+    </div>
+    <p class="note" id="msg" role="status">No payment now. We confirm the price first.</p>
+  </form>
+
+  <aside class="side">
+    <div class="next">
+      <h3>What happens next</h3>
+      <ol>
+        <li><span><b>You send your request</b>It takes about a minute.</span></li>
+        <li><span><b>We reply with a quote</b>Price and availability, confirmed with you.</span></li>
+        <li><span><b>You confirm, we move</b>Your car, bus or cargo is on its way.</span></li>
+      </ol>
+    </div>
+    <div class="help">
+      <h3>Prefer to talk?</h3>
+      <p>Our team is available 24/7.</p>
+      <a href="tel:+2347049111157">0704 911 1157</a>
+      <a href="tel:+2347063527150">0706 352 7150</a>
+    </div>
+  </aside>
+</div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; <span id="yr">2026</span> Stride Logistics &amp; Rentals Nigeria Limited &middot; RC 7351224</span>
+    <span><a href="tel:+2347049111157">0704 911 1157</a> &middot; <a href="mailto:info@thestridelogisticsrentals.com">info@thestridelogisticsrentals.com</a></span>
+  </div>
+</footer>
+
+<a class="wa" id="fab" aria-label="Chat with Stride on WhatsApp" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="#fff" d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5z"/><path fill="#25D366" d="M8.6 7.4c.3-.3.7-.3.9 0l1 2c.1.3 0 .5-.2.7l-.6.6a6.2 6.2 0 0 0 2.6 2.6l.6-.6c.2-.2.5-.3.7-.2l2 1c.3.2.3.6 0 .9-.7.9-1.7 1.3-2.8 1-2.6-.7-4.6-2.7-5.3-5.3-.3-1.1.1-2.1 1.1-2.7z"/></svg></a>
+
+<script>
+(function(){
+  var WA="2347049111157",MAIL="info@thestridelogisticsrentals.com";
+  var NAMES={car:"Car rental",bus:"18-seater bus hire",freight:"Freight and haulage",other:"Other service"};
+  document.getElementById("yr").textContent=new Date().getFullYear();
+  document.getElementById("fab").href="https://wa.me/"+WA+"?text="+encodeURIComponent("Hello Stride, I would like to make an enquiry.");
+
+  var btn=document.querySelector(".menu"),list=document.getElementById("menu");
+  btn.addEventListener("click",function(){btn.setAttribute("aria-expanded",list.classList.toggle("open"))});
+
+  var radios=document.querySelectorAll('input[name=svc]'),panels=document.querySelectorAll(".panel");
+  var today=new Date().toISOString().split("T")[0];
+  document.querySelectorAll('input[type=date]').forEach(function(d){d.min=today});
+
+  function show(v){
+    panels.forEach(function(p){
+      var on=p.dataset.p===v;
+      p.hidden=!on;
+      p.querySelectorAll("input,select,textarea").forEach(function(el){el.disabled=!on});
+    });
+  }
+  radios.forEach(function(r){r.addEventListener("change",function(){show(r.value)})});
+
+  // preselect from link, e.g. quote.html?service=bus
+  var q=new URLSearchParams(location.search).get("service");
+  if(q&&NAMES[q]){document.querySelector('input[value="'+q+'"]').checked=true}
+  show(document.querySelector('input[name=svc]:checked').value);
+
+  var via="wa";
+  document.querySelectorAll("[data-via]").forEach(function(b){b.addEventListener("click",function(){via=b.dataset.via})});
+
+  document.getElementById("qf").addEventListener("submit",function(e){
+    e.preventDefault();
+    var v=document.querySelector('input[name=svc]:checked').value;
+    var panel=document.querySelector('.panel[data-p="'+v+'"]');
+    var msg=document.getElementById("msg");
+
+    // simple validation
+    var bad=null;
+    document.querySelectorAll("#qf input:not(:disabled),#qf textarea:not(:disabled),#qf select:not(:disabled)").forEach(function(el){
+      if(!bad&&el.required&&!el.value.trim())bad=el;
+    });
+    if(bad){msg.textContent="Please fill in this field: "+(bad.labels&&bad.labels[0]?bad.labels[0].textContent:"required field");msg.style.color="#B42318";bad.focus();return}
+    msg.style.color="";msg.textContent="Opening your message...";
+
+    var lines=["Hello Stride, I would like a quote for: "+NAMES[v],""];
+    panel.querySelectorAll("[data-l]").forEach(function(el){if(el.value.trim())lines.push(el.dataset.l+": "+el.value)});
+    lines.push("","Name: "+document.getElementById("n1").value,"Phone: "+document.getElementById("n2").value);
+    var extra=document.getElementById("n3").value.trim();
+    if(extra)lines.push("Notes: "+extra);
+    var text=lines.join("\n");
+
+    if(via==="mail"){
+      location.href="mailto:"+MAIL+"?subject="+encodeURIComponent("Quote request: "+NAMES[v])+"&body="+encodeURIComponent(text);
+    }else{
+      window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(text),"_blank","noopener");
+    }
+  });
+})();
+</script>
+</body>
+</html>

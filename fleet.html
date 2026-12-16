@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Our Fleet | Stride Logistics &amp; Rentals Nigeria Limited</title>
+<meta name="description" content="Economy, SUV, sedan and executive cars plus 18-seater buses for hire in Abuja. Request a car and get a quote on WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0A2150;--navy-2:#102E6B;--teal:#1FA79B;--teal-d:#0E7C74;--mist:#EEF5F8;--ink:#0B1A38;--muted:#52627F;--amber:#FFB52E;--display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--body:"Instrument Sans","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--body);color:var(--ink);background:#fff;line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+a{color:inherit}svg{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--display);line-height:1.08;letter-spacing:-.02em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 16px var(--body);padding:14px 26px;border-radius:999px;border:2px solid transparent;text-decoration:none;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-amber{background:var(--amber);color:var(--navy)}.btn-amber:hover{background:#ffc552}
+.btn-ghost{border-color:rgba(255,255,255,.45);color:#fff}.btn-ghost:hover{background:rgba(255,255,255,.1)}
+
+/* header */
+header{position:sticky;top:0;z-index:50;background:rgba(10,33,80,.96);backdrop-filter:blur(8px)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font:800 22px var(--display);color:#fff;text-decoration:none;display:flex;align-items:center;gap:10px;letter-spacing:-.02em}
+.logo i{display:block;width:30px;height:30px;background:var(--teal);clip-path:polygon(0 0,60% 0,100% 50%,60% 100%,0 100%,40% 50%)}
+.logo small{display:block;font:500 11px var(--body);color:#9fb4d8;margin-top:-3px}
+nav ul{display:flex;gap:30px;list-style:none;align-items:center}
+nav a{color:#dbe6fb;text-decoration:none;font-weight:500;font-size:15px}
+nav a:hover,nav a[aria-current]{color:#fff}
+nav a[aria-current]{border-bottom:2px solid var(--teal);padding-bottom:4px}
+nav .btn{padding:10px 20px;color:var(--navy)}
+.menu{display:none;margin-left:auto;background:none;border:0;color:#fff;width:44px;height:44px;cursor:pointer}
+.menu span,.menu span:before,.menu span:after{display:block;width:24px;height:2px;background:#fff;position:relative;margin:auto}
+.menu span:before,.menu span:after{content:"";position:absolute;left:0}
+.menu span:before{top:-7px}.menu span:after{top:7px}
+
+/* page hero */
+.phero{background-color:var(--navy);background-image:linear-gradient(100deg,rgba(10,33,80,.96),rgba(16,46,107,.8)),var(--page-img,none);background-size:cover;background-position:center;color:#fff;padding:64px 0 72px;position:relative;overflow:hidden}
+.phero:after{content:"";position:absolute;right:-8%;top:-40%;width:40%;height:180%;background:var(--teal);opacity:.16;transform:skewX(-18deg)}
+.phero .wrap{position:relative;z-index:2}
+.crumbs{font-size:14px;color:#9fb4d8;margin-bottom:18px}
+.crumbs a{text-decoration:none}.crumbs a:hover{color:#fff}
+.phero h1{font-size:clamp(38px,5.6vw,64px);font-weight:800;max-width:14em}
+.phero p{color:#c9d8f3;font-size:18px;max-width:32em;margin:18px 0 28px}
+
+/* filters + grid */
+.fleet{padding:64px 0 88px;background:var(--mist)}
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:32px}
+.filters button{font:600 15px var(--body);padding:10px 20px;border-radius:999px;border:1.5px solid #c9d7e2;background:#fff;color:var(--navy);cursor:pointer}
+.filters button[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+.cars{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.car{background:#fff;border-radius:22px;overflow:hidden;display:flex;flex-direction:column;border:1px solid #dbe5ee;transition:transform .2s,box-shadow .2s}
+.car:hover{transform:translateY(-4px);box-shadow:0 20px 40px -22px rgba(10,33,80,.4)}
+.car[hidden]{display:none}
+.ph{height:190px;background:linear-gradient(135deg,#dfeef3,#c4dde6);display:grid;place-items:center;position:relative}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.ph svg{width:150px;stroke:var(--navy-2);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;opacity:.75}
+.tag{position:absolute;left:14px;top:14px;background:var(--navy);color:#fff;font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px}
+.body{padding:24px;display:flex;flex-direction:column;gap:10px;flex:1}
+.body h3{font-size:23px;color:var(--navy)}
+.body p{color:var(--muted);font-size:15.5px}
+.best{list-style:none;display:flex;gap:8px;flex-wrap:wrap}
+.best li{font-size:13px;background:var(--mist);color:var(--navy-2);padding:4px 11px;border-radius:999px;font-weight:500}
+.foot{margin-top:auto;padding-top:14px;display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid #e3ebf2}
+.foot span{font-size:14px;color:var(--muted)}
+.foot .btn{padding:10px 18px;font-size:14.5px;background:var(--teal);color:#fff}
+.foot .btn:hover{background:var(--teal-d)}
+
+/* request */
+.req{padding:88px 0;background:var(--navy);color:#fff}
+.req-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
+.req h2{font-size:clamp(32px,4.4vw,50px);font-weight:800}
+.req .intro p{color:#b9c9e6;margin-top:16px;max-width:24em}
+.asks{list-style:none;margin-top:26px;display:grid;gap:12px}
+.asks li{display:flex;gap:12px;align-items:center;color:#dbe6fb;font-size:16px}
+.asks li:before{content:"";flex:none;width:10px;height:10px;background:var(--amber);clip-path:polygon(0 0,60% 0,100% 50%,60% 100%,0 100%,40% 50%)}
+.card{background:#fff;color:var(--ink);border-radius:24px;padding:34px}
+.card h3{font-size:24px;color:var(--navy);margin-bottom:18px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.full{grid-column:1/-1}
+label{font-size:13px;font-weight:600;color:var(--navy);display:block;margin-bottom:4px}
+input,select{width:100%;font:500 16px var(--body);padding:12px;border:1.5px solid #cfdbe6;border-radius:10px;background:#fff;color:var(--ink)}
+input:focus,select:focus{border-color:var(--teal);outline:none;box-shadow:0 0 0 3px rgba(31,167,155,.25)}
+.card .btn{width:100%;margin-top:18px;background:var(--teal);color:#fff}
+.card .btn:hover{background:var(--teal-d)}
+.note{font-size:12.5px;color:var(--muted);text-align:center;margin-top:10px}
+
+/* footer */
+footer{background:#061433;color:#9fb4d8;font-size:14px;border-top:4px solid var(--teal);padding:28px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+footer a{text-decoration:none}footer a:hover{color:#fff}
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.3)}
+
+@media(max-width:980px){.cars{grid-template-columns:1fr 1fr}.req-grid{grid-template-columns:1fr;gap:36px}}
+@media(max-width:760px){
+  .menu{display:block}
+  nav ul{position:absolute;top:68px;left:0;right:0;background:var(--navy);flex-direction:column;padding:12px 24px 24px;gap:18px;align-items:flex-start;display:none}
+  nav ul.open{display:flex}
+  .cars{grid-template-columns:1fr}.fields{grid-template-columns:1fr}.card{padding:26px 20px}
+  .fleet,.req{padding:56px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="stride-homepage.html" aria-label="Stride home"><i></i><span>STRIDE<small>Logistics &amp; Rentals</small></span></a>
+    <button class="menu" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <nav aria-label="Main">
+      <ul id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="fleet.html" aria-current="page">Fleet</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a class="btn btn-amber" href="quote.html">Get a quote</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="phero">
+  <div class="wrap">
+    <div class="crumbs"><a href="stride-homepage.html">Home</a> / Fleet</div>
+    <h1>Pick the car that fits your trip</h1>
+    <p>Economy, SUV, sedan and executive cars, plus 18-seater buses for Abuja and its satellite towns. Choose a class and we confirm the exact vehicle and price on WhatsApp.</p>
+    <a class="btn btn-amber" href="#request">Request a car</a>
+  </div>
+</section>
+
+<section class="fleet" id="fleet">
+  <div class="wrap">
+    <div class="filters" role="group" aria-label="Filter vehicles">
+      <button aria-pressed="true" data-f="all">All</button>
+      <button aria-pressed="false" data-f="car">Cars</button>
+      <button aria-pressed="false" data-f="bus">Buses</button>
+    </div>
+
+    <div class="cars">
+      <article class="car" data-t="car">
+        <div class="ph"><span class="tag">Economy</span><svg viewBox="0 0 80 40"><path d="M6 28l6-14h40l8 10 14 3v1H6zM20 14l-4 10M42 14v10"/><circle cx="22" cy="30" r="5"/><circle cx="58" cy="30" r="5"/></svg></div>
+        <div class="body"><h3>Economy cars</h3><p>Fuel-smart cars for everyday errands, city trips and airport runs.</p>
+          <ul class="best"><li>City trips</li><li>Errands</li><li>Short hire</li></ul>
+          <div class="foot"><span>Price on request</span><a class="btn pick" href="#request" data-v="Economy">Request</a></div></div>
+      </article>
+      <article class="car" data-t="car">
+        <div class="ph"><span class="tag">SUV</span><svg viewBox="0 0 80 40"><path d="M6 30V18l10-8h34l10 8h14v12zM30 10v8"/><circle cx="22" cy="31" r="5"/><circle cx="58" cy="31" r="5"/></svg></div>
+        <div class="body"><h3>SUVs</h3><p>Extra room and ground clearance for family trips and long roads.</p>
+          <ul class="best"><li>Family</li><li>Long distance</li><li>Luggage</li></ul>
+          <div class="foot"><span>Price on request</span><a class="btn pick" href="#request" data-v="SUV">Request</a></div></div>
+      </article>
+      <article class="car" data-t="car">
+        <div class="ph"><span class="tag">Sedan</span><svg viewBox="0 0 80 40"><path d="M4 28l8-12h34l12 10 18 2v2H4zM30 16v10"/><circle cx="22" cy="30" r="5"/><circle cx="60" cy="30" r="5"/></svg></div>
+        <div class="body"><h3>Sedans</h3><p>Smooth, comfortable rides for work, travel and daily use.</p>
+          <ul class="best"><li>Business</li><li>Comfort</li><li>Daily use</li></ul>
+          <div class="foot"><span>Price on request</span><a class="btn pick" href="#request" data-v="Sedan">Request</a></div></div>
+      </article>
+      <article class="car" data-t="car">
+        <div class="ph"><span class="tag">Executive</span><svg viewBox="0 0 80 40"><path d="M4 27l7-11h36l14 8 15 3v3H4zM26 16v9M44 16v9"/><circle cx="22" cy="30" r="5"/><circle cx="62" cy="30" r="5"/></svg></div>
+        <div class="body"><h3>Executive cars</h3><p>Premium cars for meetings, events, weddings and important guests.</p>
+          <ul class="best"><li>Events</li><li>Meetings</li><li>VIP guests</li></ul>
+          <div class="foot"><span>Price on request</span><a class="btn pick" href="#request" data-v="Executive">Request</a></div></div>
+      </article>
+      <article class="car" data-t="bus">
+        <div class="ph"><span class="tag">18 seats</span><svg viewBox="0 0 80 40"><rect x="6" y="6" width="68" height="26" rx="5"/><path d="M6 20h68M20 8v12M36 8v12M52 8v12"/><circle cx="20" cy="34" r="4"/><circle cx="60" cy="34" r="4"/></svg></div>
+        <div class="body"><h3>18-seater bus</h3><p>Comfortable group transport for Abuja and its satellite towns.</p>
+          <ul class="best"><li>Staff runs</li><li>Events</li><li>Group trips</li></ul>
+          <div class="foot"><span>Price on request</span><a class="btn pick" href="#request" data-v="18-seater bus">Request</a></div></div>
+      </article>
+      <article class="car" data-t="car">
+        <div class="ph"><span class="tag">Your choice</span><svg viewBox="0 0 80 40"><path d="M6 30l6-14h40l8 10 14 3v1H6z"/><circle cx="62" cy="12" r="6"/><path d="M67 16l8 8"/><circle cx="22" cy="31" r="5"/></svg></div>
+        <div class="body"><h3>Not sure which?</h3><p>Tell us your trip, group size and budget and we will recommend a class.</p>
+          <ul class="best"><li>Advice</li><li>Any class</li></ul>
+          <div class="foot"><span>Free to ask</span><a class="btn pick" href="#request" data-v="Not sure, advise me">Ask us</a></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="req" id="request">
+  <div class="wrap req-grid">
+    <div class="intro">
+      <h2>Request your vehicle</h2>
+      <p>Fill the form and it opens in WhatsApp, ready to send. We reply with price and availability.</p>
+      <ul class="asks"><li>Which car or bus you want</li><li>Pickup date and how many days</li><li>With a driver or self-drive</li><li>Where we should meet you</li></ul>
+    </div>
+    <form class="card" id="rf">
+      <h3>Rental request</h3>
+      <div class="fields">
+        <div class="full"><label for="v">Vehicle</label><select id="v"><option>Economy</option><option>SUV</option><option>Sedan</option><option>Executive</option><option>18-seater bus</option><option>Not sure, advise me</option></select></div>
+        <div><label for="d">Pickup date</label><input id="d" type="date" required></div>
+        <div><label for="n">Days needed</label><input id="n" type="number" min="1" value="1" required></div>
+        <div><label for="dr">Driver</label><select id="dr"><option>Self-drive</option><option>With driver</option></select></div>
+        <div><label for="nm">Your name</label><input id="nm" autocomplete="name" required></div>
+        <div class="full"><label for="loc">Pickup location</label><input id="loc" placeholder="e.g. Wuse 2, Abuja" required></div>
+      </div>
+      <button class="btn" type="submit">Send on WhatsApp</button>
+      <p class="note">No payment now. We confirm price first.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; <span id="yr">2026</span> Stride Logistics &amp; Rentals Nigeria Limited &middot; RC 7351224</span>
+    <span><a href="tel:+2347049111157">0704 911 1157</a> &middot; <a href="mailto:info@thestridelogisticsrentals.com">info@thestridelogisticsrentals.com</a></span>
+  </div>
+</footer>
+
+<a class="wa" aria-label="Chat with Stride on WhatsApp" href="https://wa.me/2347049111157?text=Hello%20Stride%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="#fff" d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5z"/><path fill="#25D366" d="M8.6 7.4c.3-.3.7-.3.9 0l1 2c.1.3 0 .5-.2.7l-.6.6a6.2 6.2 0 0 0 2.6 2.6l.6-.6c.2-.2.5-.3.7-.2l2 1c.3.2.3.6 0 .9-.7.9-1.7 1.3-2.8 1-2.6-.7-4.6-2.7-5.3-5.3-.3-1.1.1-2.1 1.1-2.7z"/></svg></a>
+
+<script>
+(function(){
+  var WA="2347049111157";
+  document.getElementById("yr").textContent=new Date().getFullYear();
+
+  var btn=document.querySelector(".menu"),list=document.getElementById("menu");
+  btn.addEventListener("click",function(){btn.setAttribute("aria-expanded",list.classList.toggle("open"))});
+  list.addEventListener("click",function(e){if(e.target.tagName==="A"){list.classList.remove("open");btn.setAttribute("aria-expanded",false)}});
+
+  // filters
+  var fb=document.querySelectorAll(".filters button"),cards=document.querySelectorAll(".car");
+  fb.forEach(function(b){b.addEventListener("click",function(){
+    fb.forEach(function(x){x.setAttribute("aria-pressed",x===b)});
+    cards.forEach(function(c){c.hidden=b.dataset.f!=="all"&&c.dataset.t!==b.dataset.f});
+  })});
+
+  // preselect vehicle from card
+  document.querySelectorAll(".pick").forEach(function(a){a.addEventListener("click",function(){document.getElementById("v").value=a.dataset.v})});
+
+  var d=document.getElementById("d");d.min=new Date().toISOString().split("T")[0];
+
+  document.getElementById("rf").addEventListener("submit",function(e){
+    e.preventDefault();
+    var g=function(i){return document.getElementById(i).value};
+    var m="Hello Stride, I would like to request a vehicle.\nName: "+g("nm")+"\nVehicle: "+g("v")+"\nPickup date: "+g("d")+"\nDays: "+g("n")+"\nDriver: "+g("dr")+"\nPickup location: "+g("loc");
+    window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(m),"_blank","noopener");
+  });
+})();
+</script>
+</body>
+</html>

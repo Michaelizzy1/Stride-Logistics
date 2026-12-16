@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us | Stride Logistics &amp; Rentals Nigeria Limited</title>
+<meta name="description" content="Call, WhatsApp or email Stride Logistics &amp; Rentals in Abuja. Get a quote for car hire, bus hire, logistics and haulage.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0A2150;--navy-2:#102E6B;--teal:#1FA79B;--teal-d:#0E7C74;--mist:#EEF5F8;--ink:#0B1A38;--muted:#52627F;--amber:#FFB52E;--display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--body:"Instrument Sans","Segoe UI",system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font-family:var(--body);color:var(--ink);background:#fff;line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+a{color:inherit}svg{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:4px}
+h1,h2,h3{font-family:var(--display);line-height:1.08;letter-spacing:-.02em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font:600 16px var(--body);padding:14px 26px;border-radius:999px;border:2px solid transparent;text-decoration:none;cursor:pointer;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-amber{background:var(--amber);color:var(--navy)}.btn-amber:hover{background:#ffc552}
+
+header{position:sticky;top:0;z-index:50;background:rgba(10,33,80,.97);backdrop-filter:blur(8px)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font:800 22px var(--display);color:#fff;text-decoration:none;display:flex;align-items:center;gap:10px;letter-spacing:-.02em}
+.logo i{display:block;width:30px;height:30px;background:var(--teal);clip-path:polygon(0 0,60% 0,100% 50%,60% 100%,0 100%,40% 50%)}
+.logo small{display:block;font:500 11px var(--body);color:#9fb4d8;margin-top:-3px}
+nav ul{display:flex;gap:30px;list-style:none;align-items:center}
+nav a{color:#dbe6fb;text-decoration:none;font-weight:500;font-size:15px}
+nav a:hover,nav a[aria-current]{color:#fff}
+nav a[aria-current]{border-bottom:2px solid var(--teal);padding-bottom:4px}
+nav .btn{padding:10px 20px;color:var(--navy)}
+.menu{display:none;margin-left:auto;background:none;border:0;color:#fff;width:44px;height:44px;cursor:pointer}
+.menu span,.menu span:before,.menu span:after{display:block;width:24px;height:2px;background:#fff;position:relative;margin:auto}
+.menu span:before,.menu span:after{content:"";position:absolute;left:0}
+.menu span:before{top:-7px}.menu span:after{top:7px}
+
+.phero{background:linear-gradient(100deg,var(--navy),var(--navy-2));color:#fff;padding:64px 0 120px;position:relative;overflow:hidden}
+.phero:after{content:"";position:absolute;right:-8%;top:-40%;width:40%;height:180%;background:var(--teal);opacity:.16;transform:skewX(-18deg)}
+.phero .wrap{position:relative;z-index:2}
+.crumbs{font-size:14px;color:#9fb4d8;margin-bottom:18px}
+.crumbs a{text-decoration:none}.crumbs a:hover{color:#fff}
+.phero h1{font-size:clamp(38px,5.6vw,64px);font-weight:800;max-width:12em}
+.phero p{color:#c9d8f3;font-size:18px;max-width:32em;margin-top:18px}
+
+/* quick cards overlap hero */
+.quick{margin-top:-64px;position:relative;z-index:5}
+.quick .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.qc{background:#fff;border:1px solid #dbe5ee;border-radius:22px;padding:28px;text-decoration:none;box-shadow:0 22px 40px -26px rgba(10,33,80,.45);transition:transform .2s,border-color .2s;display:block}
+.qc:hover{transform:translateY(-4px);border-color:var(--teal)}
+.qc svg{width:34px;height:34px;stroke:var(--teal);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:14px}
+.qc h3{font-size:21px;color:var(--navy);margin-bottom:4px}
+.qc p{font-size:15px;color:var(--muted)}
+.qc b{display:block;margin-top:10px;font-weight:600;color:var(--teal-d);font-size:16px;word-break:break-word}
+
+/* main */
+.main{padding:88px 0}
+.touch{display:grid;grid-template-columns:.9fr 1.1fr;gap:20px;align-items:stretch}
+.t-info{background:var(--navy);color:#fff;border-radius:24px;padding:40px;display:flex;flex-direction:column;gap:30px;position:relative;overflow:hidden}
+.t-info:after{content:"";position:absolute;right:-60px;bottom:-60px;width:220px;height:220px;background:var(--teal);opacity:.14;transform:rotate(45deg)}
+.t-info h3{font:600 14px var(--body);color:#7fd8d0;margin-bottom:6px}
+.t-row{display:flex;align-items:center;gap:14px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.14);text-decoration:none;color:#fff;font-weight:500;font-size:19px;position:relative;z-index:1}
+.t-row:last-child{border-bottom:0}.t-row:hover{color:var(--amber)}
+.t-row svg{flex:none;width:22px;height:22px;stroke:var(--teal);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.t-row.sm{font-size:16px;word-break:break-word}
+.t-note{font-size:14.5px;color:#b9c9e6;position:relative;z-index:1}
+.t-reg{font-size:13.5px;color:#9fb4d8;position:relative;z-index:1;margin-top:auto}
+.t-form{background:#fff;border:1px solid #d9e4ec;border-radius:24px;padding:38px}
+.t-form h2{font-size:28px;color:var(--navy);margin-bottom:6px}
+.t-form .sub{color:var(--muted);font-size:15px;margin-bottom:22px}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.full{grid-column:1/-1}
+label{font-size:13px;font-weight:600;color:var(--navy);display:block;margin-bottom:4px}
+input,select,textarea{width:100%;font:500 16px var(--body);padding:12px;border:1.5px solid #cfdbe6;border-radius:10px;background:#fff;color:var(--ink)}
+textarea{resize:vertical;min-height:120px}
+input:focus,select:focus,textarea:focus{border-color:var(--teal);outline:none;box-shadow:0 0 0 3px rgba(31,167,155,.25)}
+.acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.acts .btn{flex:1;min-width:180px}
+.send-wa{background:var(--teal);color:#fff}.send-wa:hover{background:var(--teal-d)}
+.send-mail{background:transparent;color:var(--navy);border-color:#b8c9d8}.send-mail:hover{background:var(--mist)}
+.note{font-size:12.5px;color:var(--muted);text-align:center;margin-top:12px}
+
+/* coverage strip */
+.strip{background:var(--mist);padding:64px 0}
+.strip .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.strip .col{padding:0 28px}
+.strip .col+.col{border-left:1px solid #cddbe6}
+.strip .col:first-child{padding-left:0}
+.strip h3{font-size:22px;color:var(--navy);margin-bottom:8px}
+.strip p{color:var(--muted);font-size:16px}
+
+footer{background:#061433;color:#9fb4d8;font-size:14px;border-top:4px solid var(--teal);padding:28px 0}
+footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap}
+footer a{text-decoration:none}footer a:hover{color:#fff}
+.wa{position:fixed;right:18px;bottom:18px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 24px rgba(0,0,0,.3)}
+
+@media(max-width:980px){.touch{grid-template-columns:1fr}.quick .wrap{grid-template-columns:1fr}.strip .wrap{grid-template-columns:1fr;gap:28px}.strip .col,.strip .col+.col{padding:0;border:0}}
+@media(max-width:760px){
+  .menu{display:block}
+  nav ul{position:absolute;top:68px;left:0;right:0;background:var(--navy);flex-direction:column;padding:12px 24px 24px;gap:18px;align-items:flex-start;display:none}
+  nav ul.open{display:flex}
+  .main{padding:60px 0}.fields{grid-template-columns:1fr}
+  .t-info,.t-form{padding:28px 22px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html" aria-label="Stride home"><i></i><span>STRIDE<small>Logistics &amp; Rentals</small></span></a>
+    <button class="menu" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+    <nav aria-label="Main">
+      <ul id="menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="fleet.html">Fleet</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+        <li><a class="btn btn-amber" href="quote.html">Get a quote</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="phero">
+  <div class="wrap">
+    <div class="crumbs"><a href="stride-homepage.html">Home</a> / Contact</div>
+    <h1>Let us know what you need</h1>
+    <p>Call, message or email us. We reply with price and availability for cars, buses, freight and travel.</p>
+  </div>
+</section>
+
+<section class="quick">
+  <div class="wrap">
+    <a class="qc" href="tel:+2347049111157"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><h3>Call us</h3><p>Speak to the team directly.</p><b>0704 911 1157</b></a>
+    <a class="qc wa-req" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.800 13.500L3 21l4.600-1.200A9 9 0 1 0 12 3z"/></svg><h3>WhatsApp</h3><p>Send your request in minutes.</p><b>Start a chat</b></a>
+    <a class="qc" href="mailto:info@thestridelogisticsrentals.com"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><h3>Email</h3><p>For quotes and company enquiries.</p><b>info@thestridelogisticsrentals.com</b></a>
+  </div>
+</section>
+
+<section class="main" id="enquiry">
+  <div class="wrap touch">
+    <div class="t-info">
+      <div>
+        <h3>Hotlines</h3>
+        <a class="t-row" href="tel:+2347049111157"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>0704 911 1157</a>
+        <a class="t-row" href="tel:+2347063527150"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>0706 352 7150</a>
+        <a class="t-row" href="tel:+2348159502888"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>0815 950 2888</a>
+        <a class="t-row" href="tel:+2348123107719"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>0812 310 7719</a>
+      </div>
+      <div>
+        <h3>Online</h3>
+        <a class="t-row sm" href="mailto:info@thestridelogisticsrentals.com"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>info@thestridelogisticsrentals.com</a>
+        <a class="t-row sm" href="https://www.thestridelogisticsrentals.com"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>www.thestridelogisticsrentals.com</a>
+      </div>
+      <p class="t-reg">Registered in Nigeria &middot; RC 7351224<br>Serving Abuja, FCT and beyond</p>
+    </div>
+
+    <form class="t-form" id="enq">
+      <h2>Send an enquiry</h2>
+      <p class="sub">Tell us what you need. Send it on WhatsApp for the fastest reply, or by email.</p>
+      <div class="fields">
+        <div><label for="e1">Your name</label><input id="e1" autocomplete="name" required></div>
+        <div><label for="e2">Phone number</label><input id="e2" type="tel" autocomplete="tel" required></div>
+        <div class="full"><label for="e3">Service</label><select id="e3"><option>Car rental</option><option>18-seater bus hire</option><option>Logistics and haulage</option><option>Fleet management</option><option>Hotel reservation</option><option>Flight booking</option><option>Mobile security</option><option>Something else</option></select></div>
+        <div class="full"><label for="e4">Message</label><textarea id="e4" placeholder="Dates, pickup location, route or cargo details" required></textarea></div>
+      </div>
+      <div class="acts">
+        <button class="btn send-wa" type="submit" data-via="wa">Send on WhatsApp</button>
+        <button class="btn send-mail" type="submit" data-via="mail">Send by email</button>
+      </div>
+      <p class="note">We use your details only to reply to your request.</p>
+    </form>
+  </div>
+</section>
+
+<section class="strip">
+  <div class="wrap">
+    <div class="col"><h3>24/7 support</h3><p>Customer support around the clock, so you can reach us when you need us.</p></div>
+    <div class="col"><h3>Abuja, FCT and beyond</h3><p>Based in Abuja and serving customers across Nigeria.</p></div>
+    <div class="col"><h3>Registered company</h3><p>Stride Logistics &amp; Rentals Nigeria Limited, RC 7351224.</p></div>
+  </div>
+</section>
+<!-- Map slot: add a Google Maps <iframe> here once the office address is confirmed -->
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; <span id="yr">2026</span> Stride Logistics &amp; Rentals Nigeria Limited &middot; RC 7351224</span>
+    <span><a href="tel:+2347049111157">0704 911 1157</a> &middot; <a href="mailto:info@thestridelogisticsrentals.com">info@thestridelogisticsrentals.com</a></span>
+  </div>
+</footer>
+
+<a class="wa wa-req" aria-label="Chat with Stride on WhatsApp" href="#"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="#fff" d="M12 2.5a9.5 9.5 0 0 0-8.2 14.3L2.5 21.5l4.8-1.3A9.5 9.5 0 1 0 12 2.5z"/><path fill="#25D366" d="M8.6 7.4c.3-.3.7-.3.9 0l1 2c.1.3 0 .5-.2.7l-.6.6a6.2 6.2 0 0 0 2.6 2.6l.6-.6c.2-.2.5-.3.7-.2l2 1c.3.2.3.6 0 .9-.7.9-1.7 1.3-2.8 1-2.6-.7-4.6-2.7-5.3-5.3-.3-1.1.1-2.1 1.1-2.7z"/></svg></a>
+
+<script>
+(function(){
+  var WA="2347049111157",MAIL="info@thestridelogisticsrentals.com";
+  document.getElementById("yr").textContent=new Date().getFullYear();
+  var btn=document.querySelector(".menu"),list=document.getElementById("menu");
+  btn.addEventListener("click",function(){btn.setAttribute("aria-expanded",list.classList.toggle("open"))});
+  list.addEventListener("click",function(e){if(e.target.tagName==="A"){list.classList.remove("open");btn.setAttribute("aria-expanded",false)}});
+
+  document.querySelectorAll(".wa-req").forEach(function(a){
+    a.href="https://wa.me/"+WA+"?text="+encodeURIComponent("Hello Stride, I would like to make an enquiry.");
+    a.target="_blank";a.rel="noopener";
+  });
+
+  var via="wa";
+  document.querySelectorAll("#enq [data-via]").forEach(function(b){b.addEventListener("click",function(){via=b.dataset.via})});
+  document.getElementById("enq").addEventListener("submit",function(e){
+    e.preventDefault();
+    var g=function(i){return document.getElementById(i).value};
+    var body="Name: "+g("e1")+"\nPhone: "+g("e2")+"\nService: "+g("e3")+"\n\n"+g("e4");
+    if(via==="mail"){
+      window.location.href="mailto:"+MAIL+"?subject="+encodeURIComponent("Enquiry: "+g("e3"))+"&body="+encodeURIComponent(body);
+    }else{
+      window.open("https://wa.me/"+WA+"?text="+encodeURIComponent("Hello Stride, I would like to make an enquiry.\n"+body),"_blank","noopener");
+    }
+  });
+})();
+</script>
+</body>
+</html>
